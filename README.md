@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # SoccerRef-Agents
@@ -132,7 +134,7 @@ python -m src.utils.video_processing
 python -m src.utils.sample_subset
 ```
 
-> **Note on Video Data:** Due to copyright and size constraints, only metadata is provided in `Database/Video/video_600.json`. Raw video clips must be downloaded from [SoccerNet-MVFoul](https://github.com/SoccerNet/sn-foul).
+> **Note on Video Data:** Due to copyright and size constraints, only metadata is provided in `Database/Video/video_600.json`. Raw video clips must be downloaded from [SoccerNet-MVFoul](https://github.com/SoccerNet/sn-foul). Set `SOCCERNET_PASSWORD` in your `.env` file before running the downloader.
 
 ## Project Structure
 
